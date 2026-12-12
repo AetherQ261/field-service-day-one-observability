@@ -1,0 +1,19 @@
+# field-service-day-one-observability
+
+> A Python field-service workflow that captures work-order observations and schedules health checks with one Infrai key.
+
+## What this repository proves
+
+User outcome: A small work-order decision boundary with an HTTP client that captures observations and schedules a health check.
+Use case: field-service-observability
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `client.capture`
+
+Infrai capabilities used: errors.capture, cron.create
+Runnable entry points: see README.md
+Verification sources: `tests/test_observation.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
